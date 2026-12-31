@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PETRON // IDEA MACHINE — 2027 Launchpad</title>
+<meta name="description" content="Petron Explains outlier Shorts idea machine, USA upload clock and 2027 launchpad. Built by EDITH.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;0,900;1,900&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#ece8df; --ink:#111110; --red:#e10600; --muted:#6f6a5e;
+  --card:#f6f3ec; --line:#111110;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.5;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.14'/%3E%3C/svg%3E")}
+::selection{background:var(--red);color:#fff}
+.mono{font-family:"JetBrains Mono",monospace}
+.ticker{background:var(--ink);color:var(--paper);overflow:hidden;white-space:nowrap;padding:8px 0;font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.ticker span{display:inline-block;animation:tick 28s linear infinite;padding-right:40px}
+@keyframes tick{to{transform:translateX(-50%)}}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px clamp(16px,4vw,48px);border-bottom:2px solid var(--line);font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.15em;text-transform:uppercase}
+.logo{font-family:"Archivo",sans-serif;font-weight:900;font-size:22px;letter-spacing:-.02em}
+.logo i{color:var(--red);font-style:normal}
+.hero{position:relative;padding:clamp(28px,6vw,72px) clamp(16px,4vw,48px) 40px;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;max-width:1440px;margin:0 auto}
+@media(max-width:900px){.hero{grid-template-columns:1fr}}
+.kicker{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--red);font-weight:700}
+h1{font-family:"Archivo",sans-serif;font-weight:900;text-transform:uppercase;line-height:.86;letter-spacing:-.03em;font-size:clamp(58px,10.5vw,148px);margin:14px 0 18px;position:relative;z-index:2}
+h1 .outline{color:transparent;-webkit-text-stroke:3px var(--ink)}
+h1 .red{color:var(--red)}
+.sub{font-size:clamp(16px,2vw,20px);max-width:520px;line-height:1.5;color:#33312b}
+.sub b{background:var(--ink);color:var(--paper);padding:0 6px}
+.disc{position:absolute;width:min(46vw,520px);aspect-ratio:1;border-radius:50%;background:var(--red);right:38%;top:6%;z-index:0;opacity:.92}
+@media(max-width:900px){.disc{right:-18%;top:2%;width:72vw;opacity:.28}}
+.orbit{position:absolute;width:min(52vw,600px);aspect-ratio:1;right:34%;top:1%;z-index:1;animation:spin 40s linear infinite;pointer-events:none}
+@media(max-width:900px){.orbit{display:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-copy{position:relative;z-index:2}
+.barcode{margin-top:28px;height:44px;width:190px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 5px,var(--ink) 5px 9px,transparent 9px 12px,var(--ink) 12px 13px,transparent 13px 18px)}
+.barcode-label{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.35em;margin-top:6px;text-transform:uppercase}
+.machine{position:relative;z-index:3;background:var(--card);border:2px solid var(--line);box-shadow:10px 10px 0 var(--ink);padding:clamp(18px,3vw,30px)}
+.machine-head{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--line);padding-bottom:12px;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.live-dot{width:9px;height:9px;border-radius:50%;background:var(--red);display:inline-block;margin-right:7px;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.brand-tag{display:inline-block;background:var(--red);color:#fff;font-family:"Archivo",sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:.04em;padding:5px 12px;margin:20px 0 12px;transform:rotate(-1.5deg);font-size:15px}
+.idea-title{font-family:"Archivo",sans-serif;font-weight:900;font-size:clamp(28px,3.6vw,42px);line-height:1.02;letter-spacing:-.02em;min-height:2.1em}
+.hook{margin-top:16px;border-left:5px solid var(--red);padding:4px 0 4px 14px;font-size:17px;line-height:1.45}
+.hook small,.research small{display:block;font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.research{margin-top:14px;font-size:15px;line-height:1.5;color:#3c392f}
+.checks{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.check{font-family:"JetBrains Mono",monospace;font-size:11px;border:1.5px solid var(--line);padding:5px 9px;border-radius:999px;background:#fff8}
+.check.warn{background:var(--ink);color:var(--paper)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+button{font-family:"Archivo",sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:.05em;cursor:pointer;border:2px solid var(--line);padding:13px 20px;font-size:14px;transition:transform .12s,box-shadow .12s;background:var(--card);color:var(--ink)}
+button:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+button:active{transform:translate(1px,1px);box-shadow:1px 1px 0 var(--ink)}
+.btn-main{background:var(--red);color:#fff;border-color:var(--ink);flex:1;min-width:190px;font-size:16px}
+.spinning .idea-title{animation:shuffle .45s steps(6)}
+@keyframes shuffle{0%{transform:translateY(6px);opacity:.3}50%{transform:translateY(-4px)}100%{transform:none;opacity:1}}
+.strip{background:var(--ink);color:var(--paper);padding:clamp(30px,5vw,56px) clamp(16px,4vw,48px)}
+.strip-inner{max-width:1344px;margin:0 auto}
+.strip h2,.section h2{font-family:"Archivo",sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(32px,5vw,58px);line-height:.95;letter-spacing:-.02em}
+.strip h2 .red{color:var(--red)}
+.clock-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:28px}
+.clock-card{border:1.5px solid #55524a;padding:20px;background:#171716}
+.clock-card small{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#a49d8c}
+.clock-card .big{font-family:"Archivo",sans-serif;font-weight:900;font-size:clamp(30px,4vw,44px);margin:8px 0 4px}
+.clock-card p{color:#c9c3b4;font-size:14px;line-height:1.5}
+.clock-card.next{border-color:var(--red);box-shadow:6px 6px 0 var(--red)}
+.section{max-width:1440px;margin:0 auto;padding:clamp(36px,6vw,72px) clamp(16px,4vw,48px)}
+.count{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.count .unit{border:2px solid var(--line);background:var(--card);box-shadow:6px 6px 0 var(--ink);padding:16px 20px;min-width:118px;text-align:center}
+.count .num{font-family:"Archivo",sans-serif;font-weight:900;font-size:52px;line-height:1}
+.count .lab{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.missions{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:30px}
+.mission{border:2px solid var(--line);padding:24px;background:var(--card);position:relative;overflow:hidden}
+.mission::after{content:attr(data-no);position:absolute;right:8px;top:-18px;font-family:"Archivo",sans-serif;font-weight:900;font-size:96px;color:transparent;-webkit-text-stroke:2px #11111022}
+.mission h3{font-family:"Archivo",sans-serif;font-weight:900;text-transform:uppercase;font-size:24px;margin:10px 0 8px}
+.mission p{line-height:1.55;color:#3c392f;font-size:15px;position:relative;z-index:1}
+.mission .tag{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--red);font-weight:700}
+.favs{margin-top:24px;display:grid;gap:10px}
+.fav{display:flex;justify-content:space-between;gap:14px;align-items:center;border:1.5px solid var(--line);background:#fff7;padding:13px 16px;font-weight:600}
+.fav button{padding:6px 11px;font-size:11px}
+.empty{color:var(--muted);font-family:"JetBrains Mono",monospace;font-size:13px}
+footer{border-top:2px solid var(--line);padding:26px clamp(16px,4vw,48px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+footer .heart{color:var(--red)}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:60}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);background:var(--ink);color:var(--paper);padding:13px 22px;font-family:"JetBrains Mono",monospace;font-size:13px;z-index:70;transition:transform .3s;border:2px solid var(--paper);box-shadow:5px 5px 0 var(--red)}
+.toast.show{transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<div class="ticker"><span id="ticker"></span></div>
+<header>
+  <div class="logo">PETRON<i>//</i>EXPLAINS</div>
+  <div>Miami · USA Audience · Est. 2026</div>
+  <div id="hdrClock">--:-- IST</div>
+</header>
+
+<section class="hero">
+  <div class="disc"></div>
+  <svg class="orbit" viewBox="0 0 200 200" aria-hidden="true">
+    <defs><path id="circ" d="M100,100 m-84,0 a84,84 0 1,1 168,0 a84,84 0 1,1 -168,0"/></defs>
+    <circle cx="100" cy="100" r="84" fill="none" stroke="#111110" stroke-width=".7" stroke-dasharray="2 5"/>
+    <text font-family="JetBrains Mono,monospace" font-size="8.5" letter-spacing="3.5" fill="#111110">
+      <textPath href="#circ">OUTLIER TOPICS · USA FIRST · 30 SECONDS · TWO SHORTS A DAY · </textPath>
+    </text>
+  </svg>
+  <div class="hero-copy">
+    <div class="kicker">Surprise drop · New Year's Eve 2026</div>
+    <h1>Idea<br><span class="outline">Machine</span><br><span class="red">2027</span></h1>
+    <p class="sub">One click. One <b>USA outlier angle</b> for the next Petron Short — recognisable brand, contradiction, customer loss. Then research the real number before a single frame is built.</p>
+    <div class="barcode"></div>
+    <div class="barcode-label">Petron · Idea Machine · v1.0</div>
+  </div>
+
+  <div class="machine" id="machine">
+    <div class="machine-head"><span><span class="live-dot"></span>Outlier Generator</span><span id="ideaNo">No. 001</span></div>
+    <div class="brand-tag" id="brandTag">Costco</div>
+    <div class="idea-title" id="ideaTitle">Press the button. Get tomorrow's Short.</div>
+    <div class="hook"><small>First 3 seconds</small><span id="hookText">The hook lands before the viewer can swipe.</span></div>
+    <div class="research"><small>Research before scripting</small><span id="researchText">Every angle here is a question to verify — never a fact to repeat blind.</span></div>
+    <div class="checks" id="checks"></div>
+    <div class="btns">
+      <button class="btn-main" id="genBtn">⚡ Generate idea</button>
+      <button id="copyBtn">Copy</button>
+      <button id="saveBtn">★ Save</button>
+    </div>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="strip-inner">
+    <div class="kicker">Never miss the slot</div>
+    <h2>USA Upload <span class="red">Clock</span></h2>
+    <div class="clock-grid">
+      <div class="clock-card"><small>New York · ET now</small><div class="big" id="etNow">--:--</div><p id="etDate">—</p></div>
+      <div class="clock-card"><small>India · IST now</small><div class="big" id="istNow">--:--</div><p id="istDate">—</p></div>
+      <div class="clock-card next"><small>Next Short slot · 12 PM / 7 PM ET</small><div class="big" id="nextSlot">--:--</div><p id="nextSlotDetail">Calculating…</p></div>
+      <div class="clock-card"><small>Countdown to slot</small><div class="big" id="slotCount">--:--:--</div><p>Script → storyboard → sample → render → Gemini check → upload.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="kicker">The year it all compounds</div>
+  <h2 id="countTitle">2027 starts in…</h2>
+  <div class="count">
+    <div class="unit"><div class="num" id="cdD">0</div><div class="lab">Days</div></div>
+    <div class="unit"><div class="num" id="cdH">0</div><div class="lab">Hours</div></div>
+    <div class="unit"><div class="num" id="cdM">0</div><div class="lab">Minutes</div></div>
+    <div class="unit"><div class="num" id="cdS">0</div><div class="lab">Seconds</div></div>
+    <button class="btn-main" id="launchBtn" style="align-self:center;max-width:280px">🚀 Launch 2027</button>
+  </div>
+
+  <div class="missions">
+    <article class="mission" data-no="01"><div class="tag">Mission 01 · YouTube</div><h3>Petron Explains</h3><p>Two 30-second Shorts a day for USA viewers. US brand + number + contradiction + customer loss. Quality over volume, every single upload.</p></article>
+    <article class="mission" data-no="02"><div class="tag">Mission 02 · SaaS</div><h3>Musito</h3><p>AI-agent blueprints people can actually use. Real proof, real checkout, no placeholders — built in public, shipped step by step.</p></article>
+    <article class="mission" data-no="03"><div class="tag">Mission 03 · Agency</div><h3>Ultimate MediaX</h3><p>Video editing and custom-coded websites for businesses that want to look as good as they actually are. No templates. No shortcuts.</p></article>
+  </div>
+
+  <h2 style="margin-top:56px">Saved <span style="color:var(--red)">Ideas</span> ★</h2>
+  <div class="favs" id="favs"><div class="empty">Nothing saved yet — generate one and hit ★ Save. Saved ideas stay in this browser.</div></div>
+</section>
+
+<footer>
+  <div>Built by EDITH <span class="heart">♥</span> for Ansh</div>
+  <div>Deployed on Voroa · India</div>
+  <div>2026 → 2027 · No filler. Only outliers.</div>
+</footer>
+<div class="toast" id="toast">Copied</div>
+
+<script>
+const BRANDS=["Costco","Chick-fil-A","McDonald's","Walmart","Amazon","Netflix","Disney","Tesla","Apple","Starbucks","Target","Dollar Tree","Buc-ee's","In-N-Out","Southwest Airlines","Spirit Airlines","GameStop","Best Buy","Home Depot","CVS","Walgreens","USPS","Amtrak","Trader Joe's","Whataburger","Las Vegas Sphere","Chase Bank","Burger King","Domino's","Uber","Airbnb","Nike","Ford","General Motors","Boeing","Hilton","Marriott","7-Eleven","IKEA USA","Aldi USA"];
+const ANGLES=[
+ {t:b=>`${b} loses money on purpose`,h:b=>`This ${b} price looks like a mistake. It's the whole strategy.`,r:b=>`Find one ${b} product or service sold at a loss, and what it forces customers to buy instead. Verify both numbers.`},
+ {t:b=>`${b}'s smallest product makes the biggest money`,h:b=>`Everyone watches the big thing. ${b} watches this tiny one.`,r:b=>`Compare margin or volume of ${b}'s smallest famous item vs its flagship. Get a sourced figure.`},
+ {t:b=>`Why ${b} says NO to customers`,h:b=>`${b} turns away paying customers every day — and gets richer.`,r:b=>`Find a real ${b} refusal rule (closed day, no service, banned item) and the revenue logic behind it.`},
+ {t:b=>`${b} charges less than it did years ago`,h:b=>`Inflation went up. This ${b} price refused to move.`,r:b=>`Find a ${b} price frozen for years, the year it was set, and what it would cost today adjusted for inflation.`},
+ {t:b=>`The ${b} rule customers hate — and keep paying for`,h:b=>`Customers complain about this ${b} rule. Then they pay again.`,r:b=>`Pick one hated ${b} fee or rule, how much it earns, and why customers don't leave.`},
+ {t:b=>`One ${b} store vs a whole rival chain`,h:b=>`One single ${b} location. Against an entire company.`,r:b=>`Find average sales per ${b} location vs a named rival's average. Same year, sourced.`},
+ {t:b=>`${b} gives it free. You pay later.`,h:b=>`The free thing at ${b} is the most expensive thing in the building.`,r:b=>`Identify a free ${b} perk, its real cost to them, and the spending it triggers.`},
+ {t:b=>`America's weirdest ${b} location`,h:b=>`This ${b} should not exist. America built it anyway.`,r:b=>`Find the strangest real ${b} location in the USA and the local rule or story that created it.`},
+ {t:b=>`${b} fired its own customers`,h:b=>`${b} looked at millions of customers and said: not you.`,r:b=>`Find a segment ${b} deliberately abandoned and what happened to profit after.`},
+ {t:b=>`The ${b} mistake that cost a fortune`,h:b=>`One decision. ${b} paid for it for years.`,r:b=>`Find a documented ${b} blunder with a sourced cost figure and the fix that followed.`},
+ {t:b=>`Why every ${b} looks exactly like this`,h:b=>`That ${b} design is not decoration. It's a trap.`,r:b=>`Pick one ${b} design detail (layout, colour, queue, menu) engineered to change spending. Source the mechanism.`},
+ {t:b=>`${b} pays people to NOT buy`,h:b=>`${b} will literally pay you to walk away. Here's why.`,r:b=>`Find a ${b} refund, guarantee or buyback that looks insane, and the maths that makes it profitable.`},
+ {t:b=>`The ${b} product that never sells — on purpose`,h:b=>`Nobody buys this ${b} item. That's exactly why it's there.`,r:b=>`Find a decoy product or price tier at ${b} designed to make another option look cheap.`},
+ {t:b=>`${b} vs the US government`,h:b=>`${b} picked a fight with America itself.`,r:b=>`Find a real ${b} clash with a US city, state or federal rule — and who won, in dollars.`},
+];
+let current=null, count=0, lastKey="";
+const $=id=>document.getElementById(id);
+function toast(msg){const t=$("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
+function generate(){
+  let brand,angle,key,tries=0;
+  do{brand=BRANDS[Math.floor(Math.random()*BRANDS.length)];angle=ANGLES[Math.floor(Math.random()*ANGLES.length)];key=brand+angle.t(brand);tries++}while(key===lastKey&&tries<20);
+  lastKey=key;count++;
+  current={brand,title:angle.t(brand),hook:angle.h(brand),research:angle.r(brand)};
+  const m=$("machine");m.classList.remove("spinning");void m.offsetWidth;m.classList.add("spinning");
+  $("brandTag").textContent=brand;
+  $("ideaTitle").textContent=current.title;
+  $("hookText").textContent=current.hook;
+  $("researchText").textContent=current.research;
+  $("ideaNo").textContent="No. "+String(count).padStart(3,"0");
+  $("checks").innerHTML='<span class="check">✓ Recognisable US brand</span><span class="check">✓ Contradiction</span><span class="check">✓ Customer-loss angle</span><span class="check warn">⚠ Verify the number first</span>';
+}
+$("genBtn").addEventListener("click",generate);
+$("copyBtn").addEventListener("click",async()=>{
+  if(!current){toast("Generate an idea first");return}
+  const text=`PETRON SHORT IDEA\nTitle: ${current.title}\nHook (0-3s): ${current.hook}\nResearch: ${current.research}\nFormat: US brand + verified number + contradiction + customer loss · 30s · Miami location`;
+  try{await navigator.clipboard.writeText(text);toast("Copied — go research the number ✓")}catch(e){toast("Copy blocked by browser")}
+});
+function loadFavs(){try{return JSON.parse(localStorage.getItem("petron-favs")||"[]")}catch(e){return[]}}
+function renderFavs(){
+  const favs=loadFavs(),box=$("favs");
+  if(!favs.length){box.innerHTML='<div class="empty">Nothing saved yet — generate one and hit ★ Save. Saved ideas stay in this browser.</div>';return}
+  box.innerHTML="";
+  favs.forEach((f,i)=>{
+    const d=document.createElement("div");d.className="fav";
+    const s=document.createElement("span");s.textContent="★ "+f.title;
+    const b=document.createElement("button");b.textContent="Remove";
+    b.onclick=()=>{const a=loadFavs();a.splice(i,1);localStorage.setItem("petron-favs",JSON.stringify(a));renderFavs();toast("Removed")};
+    d.append(s,b);box.appendChild(d);
+  });
+}
+$("saveBtn").addEventListener("click",()=>{
+  if(!current){toast("Generate an idea first");return}
+  const favs=loadFavs();
+  if(favs.some(f=>f.title===current.title)){toast("Already saved ★");return}
+  favs.unshift(current);localStorage.setItem("petron-favs",JSON.stringify(favs.slice(0,30)));renderFavs();toast("Saved ★ — now verify the number");
+});
+/* clocks */
+function fmt(tz){return new Intl.DateTimeFormat("en-US",{timeZone:tz,hour:"numeric",minute:"2-digit",hour12:true}).format(new Date())}
+function fmtDate(tz){return new Intl.DateTimeFormat("en-US",{timeZone:tz,weekday:"short",month:"short",day:"numeric",year:"numeric"}).format(new Date())}
+function etParts(d){const p=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(d);const o={};p.forEach(x=>o[x.type]=x.value);return{h:+o.hour%24,m:+o.minute}}
+function nextSlot(){
+  const base=new Date();base.setSeconds(0,0);
+  for(let i=1;i<60*49;i++){const d=new Date(base.getTime()+i*60000);const p=etParts(d);if((p.h===12||p.h===19)&&p.m===0)return d}
+  return null;
+}
+function tickClocks(){
+  $("etNow").textContent=fmt("America/New_York");$("etDate").textContent=fmtDate("America/New_York")+" · New York";
+  $("istNow").textContent=fmt("Asia/Kolkata");$("istDate").textContent=fmtDate("Asia/Kolkata")+" · India";
+  $("hdrClock").textContent=fmt("Asia/Kolkata")+" IST";
+  const slot=nextSlot();
+  if(slot){
+    const etH=etParts(slot).h;
+    $("nextSlot").textContent=(etH===12?"12:00 PM":"7:00 PM")+" ET";
+    $("nextSlotDetail").textContent="= "+new Intl.DateTimeFormat("en-IN",{timeZone:"Asia/Kolkata",weekday:"short",hour:"numeric",minute:"2-digit",hour12:true}).format(slot)+" IST · Miami location tag";
+    let diff=Math.max(0,slot-new Date());
+    const h=Math.floor(diff/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+    $("slotCount").textContent=String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")+":"+String(s).padStart(2,"0");
+  }
+  const target=Date.UTC(2026,11,31,18,30,0); // 1 Jan 2027 00:00 IST
+  let diff=target-Date.now();
+  if(diff<=0){
+    const day=Math.floor((Date.now()-target)/86400000)+1;
+    $("countTitle").innerHTML='2027 is <span style="color:var(--red)">LIVE</span> — Day '+day;
+    diff=Date.UTC(2027,11,31,18,30,0)-Date.now();
+  }
+  $("cdD").textContent=Math.floor(diff/86400000);
+  $("cdH").textContent=String(Math.floor(diff%86400000/3600000)).padStart(2,"0");
+  $("cdM").textContent=String(Math.floor(diff%3600000/60000)).padStart(2,"0");
+  $("cdS").textContent=String(Math.floor(diff%60000/1000)).padStart(2,"0");
+}
+/* confetti */
+$("launchBtn").addEventListener("click",()=>{
+  const c=$("confetti"),x=c.getContext("2d");c.width=innerWidth;c.height=innerHeight;
+  const colors=["#e10600","#111110","#ece8df","#ffb300"];
+  const parts=Array.from({length:220},()=>({x:Math.random()*c.width,y:-20-Math.random()*c.height*.4,w:6+Math.random()*8,h:8+Math.random()*12,vy:2.5+Math.random()*4,vx:-2+Math.random()*4,r:Math.random()*Math.PI,vr:-.15+Math.random()*.3,col:colors[Math.floor(Math.random()*colors.length)]}));
+  const t0=performance.now();
+  (function frame(t){
+    x.clearRect(0,0,c.width,c.height);
+    parts.forEach(p=>{p.y+=p.vy;p.x+=p.vx;p.r+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.col;x.fillRect(-p.w/2,-p.h/2,p.w,p.h);x.restore()});
+    if(t-t0<4200)requestAnimationFrame(frame);else x.clearRect(0,0,c.width,c.height);
+  })(t0);
+  toast("2027 LAUNCHED 🚀 No filler. Only outliers.");
+});
+const tickerText="PETRON EXPLAINS ✦ USA FIRST ✦ 2 SHORTS A DAY ✦ 12 PM + 7 PM ET ✦ MIAMI ✦ VERIFY THE NUMBER ✦ MUSITO ✦ ULTIMATE MEDIAX ✦ 2027 ✦ ";
+$("ticker").textContent=tickerText.repeat(4);
+generate();renderFavs();tickClocks();setInterval(tickClocks,1000);
+</script>
+</body>
+</html>
